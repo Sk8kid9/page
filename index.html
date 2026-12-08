@@ -11,7 +11,6 @@
   <!-- HEADER / BARRA DE NAVEGACIÓN -->
   <header class="navbar">
     <div class="logo">Sk8Kid9</div>
-    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
     <nav>
       <ul class="nav-links">
         <li><a href="#sobre-mi" data-es="Kid" data-en="About">Kid</a></li>
@@ -123,8 +122,6 @@
       const btn = document.getElementById('btn-idioma');
       const html = document.documentElement;
       const elements = document.querySelectorAll('[data-es][data-en]');
-      const menuToggle = document.getElementById('menu-toggle');
-      const navLinks = document.querySelector('.nav-links');
       
       function setLang(lang) {
         elements.forEach(el => {
@@ -142,24 +139,10 @@
       const saved = localStorage.getItem('lang') || 'es';
       setLang(saved);
       
-      // Toggle language
+      // Toggle
       btn.addEventListener('click', () => {
         const current = html.lang === 'es' ? 'en' : 'es';
         setLang(current);
-      });
-
-      // Hamburger menu toggle
-      menuToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('active');
-        menuToggle.setAttribute('aria-label', navLinks.classList.contains('active') ? 'Cerrar menú' : 'Abrir menú');
-      });
-
-      // Close menu when clicking nav links
-      navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          navLinks.classList.remove('active');
-          menuToggle.setAttribute('aria-label', 'Abrir menú');
-        });
       });
     })();
   </script>
