@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f1117;
+  color: #f3f4f6;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(15, 17, 23, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #262b38;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #60a5fa;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #60a5fa;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenedor {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.seccion {
+  padding: 50px 0;
+  border-bottom: 1px solid #1f2430;
+  scroll-margin-top: 70px;
+}
+
+.seccion h2 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+/* SOBRE MÍ */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.foto-perfil {
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid #3b82f6;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.info-perfil {
+  flex: 1;
+  min-width: 260px;
+}
+
+.info-perfil h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.info-perfil p {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+/* MEJORES TRUCOS */
+.grid-trucos {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card-truco {
+  background-color: #181c25;
+  border: 1px solid #282f3f;
+  border-radius: 14px;
+  padding: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card-truco:hover {
+  transform: translateY(-4px);
+  border-color: #3b82f6;
+}
+
+.card-truco h3 {
+  font-size: 1.25rem;
+  color: #60a5fa;
+  margin-bottom: 8px;
+}
+
+.card-truco p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+}
+
+.tag {
+  margin-top: auto;
+  display: inline-block;
+  font-size: 0.78rem;
+  background-color: #1e293b;
+  color: #93c5fd;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* CONTACTO */
+.contacto-box {
+  text-align: center;
+  border-bottom: none;
+}
+
+.contacto-box p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.boton-ig {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #781ec2;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+.boton-ig:hover {
+  background-color: #520c8b;
+  transform: translateY(-2px);
+}
+
+.boton-YT {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #af0816;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-TT {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-TT:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+.boton-YT:hover {
+  background-color: #920713;
+  transform: translateY(-2px);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #64748b;
+  font-size: 0.9rem;
+  border-top: 1px solid #1f2430;
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 65%; /* Prueba entre 50% (centro) y 75% (más abajo) */
+  display: block;
+}
+
+
+.thumb.placeholder { width:100%; max-width:100%; height:180px; display:flex; align-items:center; justify-content:center; background:#181c25; color:#60a5fa; font-weight:600; border-radius:8px; margin-bottom:10px; }
+
+.thumb {
+  height: 180px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
